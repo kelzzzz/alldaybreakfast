@@ -50,6 +50,7 @@
 
     <section class="left-sidebar">
       <div class="main">
+        <div class="neopets-gallery">
           <!-- start sw-rss-feed code --> 
           <script type="text/javascript"> 
           <!-- 
@@ -93,6 +94,15 @@
           </script> 
           <script type="text/javascript" src="//feed.surfing-waves.com/js/rss-feed.js"></script> 
           <div style="color:#313131;font-size:7px; text-align:right; width:100px;">powered by <a href="https://surfing-waves.com" rel="noopener" target="_blank" style="color:#e60000;">Surfing Waves</a></div> 
+        <h2>My Neopets!!</h2>
+        <a id="neopets-image-link" href="https://pets.neopets.com/cp/6wtmqtjv/1/4.png" target="_blank" rel="noopener">
+          <img id="neopets-image" src="https://pets.neopets.com/cp/6wtmqtjv/1/4.png" alt="Neopets gallery image">
+        </a>
+        <p id="neopets-name">Placeholder</p>
+        <div class="neopets-controls">
+          <button id="neopets-previous" type="button"><-</button>
+          <button id="neopets-next" type="button">-></button>
+        </div>
       </div>
     </section>
 
@@ -141,6 +151,15 @@
         </script> 
         <script type="text/javascript" src="//feed.surfing-waves.com/js/rss-feed.js"></script> 
         <div style="color:#313131;font-size:7px; text-align:right; width:100px;">powered by <a href="https://surfing-waves.com" rel="noopener" target="_blank" style="color:#e60000;">Surfing Waves</a></div> 
+      </br>
+        <label class="spotify-selector-label" for="spotify-playlist">Playlist</label>
+        <select id="spotify-playlist" class="spotify-selector">
+          <option value="main-playlist">bdsm playlist</option>
+          <option value="second-playlist">mcr playlist</option>
+        </select>
+        <div class="spotify-embed-frame">
+          <iframe id="spotify-embed" class="spotify-embed" data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/74xCvPdLpBc2j1LEFydGre?utm_source=generator&theme=0&si=7a9172121dd04afc" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
       </div>
     </aside>
 
@@ -149,4 +168,6 @@
 </div>
   </body>
   <script type="module" src="./js/event_listener.js"></script>
+  <script type="module" src="./js/neopets_gallery.js"></script>
+  <script type="module" src="./js/spotify_selector.js"></script>
 </html>

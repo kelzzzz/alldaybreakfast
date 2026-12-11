@@ -7,6 +7,14 @@ body {
   font-size: small;
 }
 
+a:link {
+  color: white;
+}
+
+a:visited {
+  color: #ff8d9e;
+}
+
 .grid-layout {
     display:grid;
     grid-template-areas:
@@ -72,6 +80,77 @@ grid-template-columns: 310px 1fr 1fr 310px;
   border-color: #e00000;
 }
 
+.neopets-gallery {
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.neopets-gallery h2 {
+  color: #e00000;
+  font-size: 1rem;
+}
+
+.neopets-gallery img {
+  display: block;
+  width: min(300px, 100%);
+  height: auto;
+  aspect-ratio: 1;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+.neopets-gallery #neopets-name {
+  margin: .5rem 0 0;
+  color: #e00000;
+}
+
+.neopets-controls {
+  display: flex;
+  justify-content: space-between;
+  margin-top: .5rem;
+}
+
+.neopets-controls button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #f00000;
+  font: inherit;
+  cursor: pointer;
+}
+
+.spotify-selector-label {
+  color: #f00000;
+}
+
+.spotify-selector {
+  display: block;
+  max-width: 100%;
+  margin: .5rem 0;
+  background: #000;
+  color: #f00000;
+  border: 1px solid #f00000;
+  font: inherit;
+}
+
+.spotify-embed-frame {
+  position: relative;
+  width: 100%;
+  height: 152px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.spotify-embed {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: 152px;
+  border-radius: 12px;
+}
+
 #statuscafe {
     padding: .5em;
     border: 1px solid;
@@ -123,7 +202,7 @@ grid-template-columns: 310px 1fr 1fr 310px;
   overflow: hidden;
   white-space: nowrap;
   margin: 0 auto;
-  letter-spacing: .15em; /* Adjust as needed */
+  letter-spacing: .15em;
   animation: 
     typing 1.5s steps(40, end),
     blink-caret .75s step-end infinite;

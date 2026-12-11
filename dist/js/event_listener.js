@@ -1,16 +1,16 @@
 import {COMMANDS, MESSAGES} from './constants.js';
 
-//cache DOM elements
 const terminal = document.getElementById("terminal");
 const response = document.getElementById('resp');
 const iframe_content = document.getElementById('cont');
 const EMPTY_PAGE_PATH = 'pages/empty.html';
 const EMPTY_STRING = "";
 
-//always keep the terminal in focus
-document.addEventListener("click", () => terminal.focus());
+document.addEventListener("click", (event) => {
+  if (event.target.closest('.neopets-gallery, .spotify-selector')) return;
+  terminal.focus({preventScroll: true});
+});
 
-//enter key event listener
 document.addEventListener('keydown', (e) => {
   if (e.key !== 'Enter') return;
 

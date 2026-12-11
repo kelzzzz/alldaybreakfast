@@ -5,7 +5,9 @@ export const COMMANDS = {
   about: 'pages/about.html',
   unrecognized: "Sorry, I don't know that command. Try 'help' for instructions!",
   'dir':'pages/under_construction.html',
-  'writing':'pages/under_construction.html',
+  '-d':'pages/under_construction.html',
+  'writing':'pages/writing.html',
+  '-w':'pages/writing.html',
   'apples':'pages/apples.html'
 };
 
